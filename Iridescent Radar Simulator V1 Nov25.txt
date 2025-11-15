@@ -1,0 +1,209 @@
+<line-height=0><link="Iridescent Radar Simulator"></link>
+
+<color=#FFF><alpha=#{!Activate3? "FF" : "00"}>Navigation Off
+
+
+
+
+<link="---------------Compass---------------"></link>
+
+<link="-------Outer Circle-------"></link><color=#FFF><alpha=#{Activate3? "FF" : "00"}><mspace=0.000001>
+
+<voffset={cos(-Heading)*UCLim*UCSize;f3}px><pos={2*sin(-Heading)*UCLim*UCSize;f3}px>N</voffset>
+
+<voffset={cos(75-Heading)*UCLim*UCSize;f3}px><pos={2*sin(75-Heading)*UCLim*UCSize;f3}px><rotate={Heading-75}>-</voffset>
+<voffset={cos(60-Heading)*UCLim*UCSize;f3}px><pos={2*sin(60-Heading)*UCLim*UCSize;f3}px><rotate={Heading-60}>-</voffset>
+<voffset={cos(45-Heading)*UCLim*UCSize;f3}px><pos={2*sin(45-Heading)*UCLim*UCSize;f3}px><rotate={Heading-45}>-</voffset>
+<voffset={cos(30-Heading)*UCLim*UCSize;f3}px><pos={2*sin(30-Heading)*UCLim*UCSize;f3}px><rotate={Heading-30}>-</voffset>
+<voffset={cos(15-Heading)*UCLim*UCSize;f3}px><pos={2*sin(15-Heading)*UCLim*UCSize;f3}px><rotate={Heading-15}>-</voffset>
+
+</rotate>
+
+<voffset={cos(90-Heading)*UCLim*UCSize;f3}px><pos={2*sin(90-Heading)*UCLim*UCSize;f3}px>E</voffset>
+
+<voffset={cos(105-Heading)*UCLim*UCSize;f3}px><pos={2*sin(105-Heading)*UCLim*UCSize;f3}px><rotate={Heading-105}>-</voffset>
+<voffset={cos(120-Heading)*UCLim*UCSize;f3}px><pos={2*sin(120-Heading)*UCLim*UCSize;f3}px><rotate={Heading-120}>-</voffset>
+<voffset={cos(135-Heading)*UCLim*UCSize;f3}px><pos={2*sin(135-Heading)*UCLim*UCSize;f3}px><rotate={Heading-135}>-</voffset>
+<voffset={cos(150-Heading)*UCLim*UCSize;f3}px><pos={2*sin(150-Heading)*UCLim*UCSize;f3}px><rotate={Heading-150}>-</voffset>
+<voffset={cos(165-Heading)*UCLim*UCSize;f3}px><pos={2*sin(165-Heading)*UCLim*UCSize;f3}px><rotate={Heading-165}>-</voffset>
+
+</rotate>
+
+<voffset={cos(180-Heading)*UCLim*UCSize;f3}px><pos={2*sin(180-Heading)*UCLim*UCSize;f3}px>S</voffset>
+
+<voffset={cos(195-Heading)*UCLim*UCSize;f3}px><pos={2*sin(195-Heading)*UCLim*UCSize;f3}px><rotate={Heading-195}>-</voffset>
+<voffset={cos(210-Heading)*UCLim*UCSize;f3}px><pos={2*sin(210-Heading)*UCLim*UCSize;f3}px><rotate={Heading-210}>-</voffset>
+<voffset={cos(225-Heading)*UCLim*UCSize;f3}px><pos={2*sin(225-Heading)*UCLim*UCSize;f3}px><rotate={Heading-225}>-</voffset>
+<voffset={cos(240-Heading)*UCLim*UCSize;f3}px><pos={2*sin(240-Heading)*UCLim*UCSize;f3}px><rotate={Heading-240}>-</voffset>
+<voffset={cos(255-Heading)*UCLim*UCSize;f3}px><pos={2*sin(255-Heading)*UCLim*UCSize;f3}px><rotate={Heading-255}>-</voffset>
+
+</rotate>
+
+<voffset={cos(270-Heading)*UCLim*UCSize;f3}px><pos={2*sin(270-Heading)*UCLim*UCSize;f3}px>W</voffset>
+
+<voffset={cos(285-Heading)*UCLim*UCSize;f3}px><pos={2*sin(285-Heading)*UCLim*UCSize;f3}px><rotate={Heading-285}>-</voffset>
+<voffset={cos(300-Heading)*UCLim*UCSize;f3}px><pos={2*sin(300-Heading)*UCLim*UCSize;f3}px><rotate={Heading-300}>-</voffset>
+<voffset={cos(315-Heading)*UCLim*UCSize;f3}px><pos={2*sin(315-Heading)*UCLim*UCSize;f3}px><rotate={Heading-315}>-</voffset>
+<voffset={cos(330-Heading)*UCLim*UCSize;f3}px><pos={2*sin(330-Heading)*UCLim*UCSize;f3}px><rotate={Heading-330}>-</voffset>
+<voffset={cos(345-Heading)*UCLim*UCSize;f3}px><pos={2*sin(345-Heading)*UCLim*UCSize;f3}px><rotate={Heading-345}>-</voffset>
+
+</rotate>
+
+<link="-------Inner Circle-------"></link><color=#FFF><alpha=#{Activate3? "0B" : "00"}>
+
+<voffset={cos(360-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(360-Heading)*UCLim*UCSize;f3}px><rotate={Heading-360}>-</voffset>
+<voffset={cos(75-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(75-Heading)*UCLim*UCSize;f3}px><rotate={Heading-75}>-</voffset>
+<voffset={cos(60-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(60-Heading)*UCLim*UCSize;f3}px><rotate={Heading-60}>-</voffset>
+<voffset={cos(45-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(45-Heading)*UCLim*UCSize;f3}px><rotate={Heading-45}>-</voffset>
+<voffset={cos(30-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(30-Heading)*UCLim*UCSize;f3}px><rotate={Heading-30}>-</voffset>
+<voffset={cos(15-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(15-Heading)*UCLim*UCSize;f3}px><rotate={Heading-15}>-</voffset>
+
+</rotate>
+
+<voffset={cos(90-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(90-Heading)*UCLim*UCSize;f3}px><rotate={Heading-90}>-</voffset>
+<voffset={cos(105-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(105-Heading)*UCLim*UCSize;f3}px><rotate={Heading-105}>-</voffset>
+<voffset={cos(120-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(120-Heading)*UCLim*UCSize;f3}px><rotate={Heading-120}>-</voffset>
+<voffset={cos(135-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(135-Heading)*UCLim*UCSize;f3}px><rotate={Heading-135}>-</voffset>
+<voffset={cos(150-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(150-Heading)*UCLim*UCSize;f3}px><rotate={Heading-150}>-</voffset>
+<voffset={cos(165-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(165-Heading)*UCLim*UCSize;f3}px><rotate={Heading-165}>-</voffset>
+
+</rotate>
+
+<voffset={cos(180-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(180-Heading)*UCLim*UCSize;f3}px><rotate={Heading-180}>-</voffset>
+<voffset={cos(195-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(195-Heading)*UCLim*UCSize;f3}px><rotate={Heading-195}>-</voffset>
+<voffset={cos(210-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(210-Heading)*UCLim*UCSize;f3}px><rotate={Heading-210}>-</voffset>
+<voffset={cos(225-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(225-Heading)*UCLim*UCSize;f3}px><rotate={Heading-225}>-</voffset>
+<voffset={cos(240-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(240-Heading)*UCLim*UCSize;f3}px><rotate={Heading-240}>-</voffset>
+<voffset={cos(255-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(255-Heading)*UCLim*UCSize;f3}px><rotate={Heading-255}>-</voffset>
+
+</rotate>
+
+<voffset={cos(270-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(270-Heading)*UCLim*UCSize;f3}px><rotate={Heading-270}>-</voffset>
+<voffset={cos(285-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(285-Heading)*UCLim*UCSize;f3}px><rotate={Heading-285}>-</voffset>
+<voffset={cos(300-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(300-Heading)*UCLim*UCSize;f3}px><rotate={Heading-300}>-</voffset>
+<voffset={cos(315-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(315-Heading)*UCLim*UCSize;f3}px><rotate={Heading-315}>-</voffset>
+<voffset={cos(330-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(330-Heading)*UCLim*UCSize;f3}px><rotate={Heading-330}>-</voffset>
+<voffset={cos(345-Heading)*UCLim*UCSize*0.5;f3}px><pos={sin(345-Heading)*UCLim*UCSize;f3}px><rotate={Heading-345}>-</voffset>
+
+</rotate>
+
+<link="---------------Target Threat Ring---------------"></link>
+
+<color=#C11><alpha=#{Activate3?(TargetDistance<=3000 & TargetSelected & sin(Time*900)>0 ? "3F" :"0F" ): "00"}>
+
+<voffset={cos(30-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(30-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-30}>∙</voffset>
+<voffset={cos(60-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(60-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-60}>∙</voffset>
+<voffset={cos(90-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(90-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-90}>∙</voffset>
+<voffset={cos(120-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(120-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-120}>∙</voffset>
+<voffset={cos(150-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(150-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-150}>∙</voffset>
+<voffset={cos(180-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(180-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-180}>∙</voffset>
+
+<voffset={cos(210-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(210-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-210}>∙</voffset>
+<voffset={cos(240-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(240-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-240}>∙</voffset>
+<voffset={cos(270-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(270-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-270}>∙</voffset>
+<voffset={cos(300-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(300-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-300}>∙</voffset>
+<voffset={cos(330-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(330-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-330}>∙</voffset>
+<voffset={cos(360-Heading)*UCLim*UCSize*TGTRing;f3}px><pos={sin(360-Heading)*UCLim*UCSize*TGTRing*2;f3}px><rotate={Heading-360}>∙</voffset>
+
+
+
+<link="---------------Radar Limits---------------"></link><color=#2F2><alpha=#{Activate3 & Activate4 ? "FF" : "00"}>
+
+
+<voffset={lerp(0,RLimV,0.9)*UCLim*UCSize;f3}px><pos={lerp(0,RLimH,0.9)*UCLim*UCSize;f3}px><rotate={-BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.7)*UCLim*UCSize;f3}px><pos={lerp(0,RLimH,0.7)*UCLim*UCSize;f3}px><rotate={-BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.5)*UCLim*UCSize;f3}px><pos={lerp(0,RLimH,0.5)*UCLim*UCSize;f3}px><rotate={-BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.3)*UCLim*UCSize;f3}px><pos={lerp(0,RLimH,0.3)*UCLim*UCSize;f3}px><rotate={-BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.1)*UCLim*UCSize;f3}px><pos={lerp(0,RLimH,0.1)*UCLim*UCSize;f3}px><rotate={-BoxLimH+90}>-</voffset>
+
+<voffset={lerp(0,RLimV,0.9)*UCLim*UCSize;f3}px><pos=-{lerp(0,RLimH,0.9)*UCLim*UCSize;f3}px><rotate={BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.7)*UCLim*UCSize;f3}px><pos=-{lerp(0,RLimH,0.7)*UCLim*UCSize;f3}px><rotate={BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.5)*UCLim*UCSize;f3}px><pos=-{lerp(0,RLimH,0.5)*UCLim*UCSize;f3}px><rotate={BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.3)*UCLim*UCSize;f3}px><pos=-{lerp(0,RLimH,0.3)*UCLim*UCSize;f3}px><rotate={BoxLimH+90}>-</voffset>
+<voffset={lerp(0,RLimV,0.1)*UCLim*UCSize;f3}px><pos=-{lerp(0,RLimH,0.1)*UCLim*UCSize;f3}px><rotate={BoxLimH+90}>-</voffset>
+
+</rotate>
+
+<voffset={min((RRange/RZoom),1)*UCLim*UCSize;f3}px>-
+<voffset={min((RRange/RZoom)*cos(BoxLimH*0.32),cos(BoxLimH*0.32))*UCLim*UCSize;f3}px><pos={2*min((RRange/RZoom)*sin(BoxLimH*0.32),sin(BoxLimH*0.32))*UCLim*UCSize;f3}px><rotate={-BoxLimH*0.32}>-
+<voffset={min((RRange/RZoom)*cos(BoxLimH*0.64),cos(BoxLimH*0.64))*UCLim*UCSize;f3}px><pos={2*min((RRange/RZoom)*sin(BoxLimH*0.64),sin(BoxLimH*0.64))*UCLim*UCSize;f3}px><rotate={-BoxLimH*0.64}>-
+<voffset={min((RRange/RZoom)*cos(BoxLimH*0.95),cos(BoxLimH*0.95))*UCLim*UCSize;f3}px><pos={2*min((RRange/RZoom)*sin(BoxLimH*0.95),sin(BoxLimH*0.95))*UCLim*UCSize;f3}px><rotate={-BoxLimH*0.95}>-
+
+<voffset={min((RRange/RZoom)*cos(BoxLimH*0.32),cos(BoxLimH*0.32))*UCLim*UCSize;f3}px><pos=-{2*min((RRange/RZoom)*sin(BoxLimH*0.32),sin(BoxLimH*0.32))*UCLim*UCSize;f3}px><rotate={BoxLimH*0.32}>-
+<voffset={min((RRange/RZoom)*cos(BoxLimH*0.64),cos(BoxLimH*0.64))*UCLim*UCSize;f3}px><pos=-{2*min((RRange/RZoom)*sin(BoxLimH*0.64),sin(BoxLimH*0.64))*UCLim*UCSize;f3}px><rotate={BoxLimH*0.64}>-
+<voffset={min((RRange/RZoom)*cos(BoxLimH*0.95),cos(BoxLimH*0.95))*UCLim*UCSize;f3}px><pos=-{2*min((RRange/RZoom)*sin(BoxLimH*0.95),sin(BoxLimH*0.95))*UCLim*UCSize;f3}px><rotate={BoxLimH*0.95}>-
+
+
+<link="---------------Radar Scan---------------"></link>
+
+<color=#FB0><alpha=#{Activate3 & Activate4 ? "1F" : "00"}>
+<voffset={(cos(Scan)*UCLim*UCSize*0.05);f3}px><pos={(2*sin(Scan)*UCLim*UCSize*0.05);f3}px><rotate={-Scan+90}>-</voffset>
+<voffset={(cos(Scan)*UCLim*UCSize*0.1);f3}px><pos={(2*sin(Scan)*UCLim*UCSize*0.1);f3}px><rotate={-Scan+90}>-</voffset>
+<voffset={(cos(Scan)*UCLim*UCSize*0.15);f3}px><pos={(2*sin(Scan)*UCLim*UCSize*0.15);f3}px><rotate={-Scan+90}>-</voffset>
+<voffset={(cos(Scan)*UCLim*UCSize*0.2);f3}px><pos={(2*sin(Scan)*UCLim*UCSize*0.2);f3}px><rotate={-Scan+90}>-</voffset>
+
+
+
+</rotate>
+
+
+<link="---------------Aircraft---------------"></link>
+
+<color=#FFF><alpha=#{Activate3? "FF" : "00"}>
+<rotate={180}>T<rotate={90}>|</rotate>
+
+
+<link="---------------Target Tracking---------------"></link>
+
+<color=#{Refresh!=0?"FFF":"F22"}><alpha=#{Activate3 & TargetSelected ? (TGTBox & Activate4 ?"FF": (RefreshRate<0.1?"7F":(RefreshRate<0.2?"6F":(RefreshRate<0.3?"BF":(RefreshRate<0.4?"5F":(RefreshRate<0.5?"4F":(RefreshRate<0.6?"3F":(RefreshRate<0.7?"2F":(RefreshRate<0.8?"1F":"00")))))))))   : "00"}>
+<voffset={TGTPosRatio*cos(HDelta);f3}px><pos={2*TGTPosRatio*sin(HDelta);f3}px>{TGTBox & Activate4 ? (Refresh!=0? "<rotate=45>▪</rotate>" : "<rotate=45>▫</rotate>"):"<size=50%>?</size>"}
+
+<link="---------------Radar Information---------------"></link>
+
+<color=#FFF><alpha=#{Activate3? "FF" : "00"}></mspace>
+<voffset=1.1px><pos=1.62px><size=50%>Scope Range</size>
+<voffset=0.95px><pos=1.62px><size=125%>{RZoom/1000;f1} km
+
+<color=#{Refresh!=0?"F55":"F22"}><alpha=#{smooth(clamp01(TGTBox),2)=1? "FF" : "00"}>
+<voffset=0.85px><pos=1.75px><size=90%>{smooth(TargetDistance/1000,Refresh?999:0);f1} km</size>
+
+<color=#2F2><alpha=#{Activate3 ? (Activate4 ? "FF" : "3F") : "00"}>
+<voffset=1.1px><pos=-1.55px><size=50%>Radar Range
+<voffset=-0.79px><pos=-1.86px>Azimuth
+<voffset=-0.79px><pos=1.66px>Scan Rate</size>
+<voffset=0.95px><pos=-1.55px>{(Activate4 ? RRange/1000 : 0);0.0} km</size>
+<voffset=-1px><pos=-1.8px><size=180%>{(Activate4? 2*Azi : 0);f0}<sup>o</sup></size>
+<voffset=-1px><pos=1.5px><size=180%>{(Activate4? 2*Azi*(ScanRate/360) : 0);f0}<sup>o</sup></size>
+<voffset=-1px><pos=1.9>/s
+
+<color=#F22><alpha=#{Activate3 & !TGTBox & TargetSelected & RefreshRate<1 ? "FF" : "00"}>
+<voffset=1.08px><size=50%>Datalink</size>
+
+
+<link="---------------Map Waypoints---------------"></link>
+
+<color=#11F><alpha=#{Activate3? "FF" : "00"}>
+
+<link="--Wright Airfield--"></link>
+
+<voffset={UCLim*min(sqrt(pow(-5450-Latitude,2)+pow(6019-Longitude,2))/RZoom,1)*cos(deltaangle(repeat(atan((6019-Longitude)/(-5450-Latitude)),180)+clamp01(6019-Longitude<0)*180,Heading));f3}px><pos={UCLim*2*min(sqrt(pow(-5450-Latitude,2)+pow(6019-Longitude,2))/RZoom,1)*-sin(deltaangle(repeat(atan((6019-Longitude)/(-5450-Latitude)),180)+clamp01(6019-Longitude<0)*180,Heading));f3}px>▫
+
+<voffset={UCLim*min(sqrt(pow(-3450-Latitude,2)+pow(6019-Longitude,2))/RZoom,1)*cos(deltaangle(repeat(atan((6019-Longitude)/(-3450-Latitude)),180)+clamp01(6019-Longitude<0)*180,Heading));f3}px><pos={UCLim*2*min(sqrt(pow(-3450-Latitude,2)+pow(6019-Longitude,2))/RZoom,1)*-sin(deltaangle(repeat(atan((6019-Longitude)/(-3450-Latitude)),180)+clamp01(6019-Longitude<0)*180,Heading));f3}px>▫
+
+<link="--Wright North Island--"></link>
+
+<voffset={UCLim*min(sqrt(pow(6109-Latitude,2)+pow(-4834-Longitude,2))/RZoom,1)*cos(deltaangle(repeat(atan((-4834-Longitude)/(6109-Latitude)),180)+clamp01(-4834-Longitude<0)*180,Heading));f3}px><pos={UCLim*2*min(sqrt(pow(6109-Latitude,2)+pow(-4834-Longitude,2))/RZoom,1)*-sin(deltaangle(repeat(atan((-4834-Longitude)/(6109-Latitude)),180)+clamp01(-4834-Longitude<0)*180,Heading));f3}px>▫
+
+<voffset={UCLim*min(sqrt(pow(6235-Latitude,2)+pow(-4120-Longitude,2))/RZoom,1)*cos(deltaangle(repeat(atan((-4120-Longitude)/(6235-Latitude)),180)+clamp01(-4120-Longitude<0)*180,Heading));f3}px><pos={UCLim*2*min(sqrt(pow(6235-Latitude,2)+pow(-4120-Longitude,2))/RZoom,1)*-sin(deltaangle(repeat(atan((-4120-Longitude)/(6235-Latitude)),180)+clamp01(-4120-Longitude<0)*180,Heading));f3}px>▫
+
+<link="--Yeager Airfield--"></link>
+
+<voffset={UCLim*min(sqrt(pow(50906-Latitude,2)+pow(25702-Longitude,2))/RZoom,1)*cos(deltaangle(repeat(atan((25702-Longitude)/(50906-Latitude)),180)+clamp01(25702-Longitude<0)*180,Heading));f3}px><pos={UCLim*2*min(sqrt(pow(50906-Latitude,2)+pow(25702-Longitude,2))/RZoom,1)*-sin(deltaangle(repeat(atan((25702-Longitude)/(50906-Latitude)),180)+clamp01(25702-Longitude<0)*180,Heading));f3}px>▫
+
+<voffset={UCLim*min(sqrt(pow(50855-Latitude,2)+pow(26022-Longitude,2))/RZoom,1)*cos(deltaangle(repeat(atan((26022-Longitude)/(50855-Latitude)),180)+clamp01(26022-Longitude<0)*180,Heading));f3}px><pos={UCLim*2*min(sqrt(pow(50855-Latitude,2)+pow(26022-Longitude,2))/RZoom,1)*-sin(deltaangle(repeat(atan((26022-Longitude)/(50855-Latitude)),180)+clamp01(26022-Longitude<0)*180,Heading));f3}px>▫
+
+
+
+
+
+<voffset=9999px>
